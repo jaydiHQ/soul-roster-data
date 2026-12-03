@@ -139,15 +139,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "5c6091c99a",
-       "name": "Lelo",
-       "tag": "",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/24f553e279b4ec34d82cb5248b90ec9a.jpg",
-       "discordId": "1496376617705017355",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "03d6418aa5",
        "name": "Prano",
        "tag": "",
@@ -825,7 +816,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-02T16:15:27.790Z"
+  "lastSync": "2026-12-03T20:06:06.449Z"
  },
- "updatedAt": "2026-12-02T16:15:27.790Z"
+ "updatedAt": "2026-12-03T20:06:06.454Z"
 }
