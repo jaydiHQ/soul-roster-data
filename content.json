@@ -454,15 +454,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "e49d53028c",
-       "name": "Cole",
-       "tag": "",
-       "avatar": "",
-       "discordId": "586361344639500299",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "7110271256",
        "name": "Quick",
        "tag": "",
@@ -816,7 +807,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-04T08:54:55.267Z"
+  "lastSync": "2026-12-05T16:59:33.743Z"
  },
- "updatedAt": "2026-12-04T08:54:55.270Z"
+ "updatedAt": "2026-12-05T16:59:33.748Z"
 }
