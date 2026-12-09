@@ -196,15 +196,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "4127af9b57",
-       "name": "Vilex",
-       "tag": "",
-       "avatar": "",
-       "discordId": "245772274102173697",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "5294b0fed3",
        "name": "Veez",
        "tag": "",
@@ -807,7 +798,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-05T16:59:33.743Z"
+  "lastSync": "2026-12-09T14:08:49.910Z"
  },
- "updatedAt": "2026-12-05T16:59:33.748Z"
+ "updatedAt": "2026-12-09T14:08:49.928Z"
 }
