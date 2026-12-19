@@ -535,15 +535,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "8c850c138c",
-       "name": "Petrixx",
-       "tag": "",
-       "avatar": "",
-       "discordId": "1419769662165483595",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "c33fad8f1d",
        "name": "opium",
        "tag": "",
@@ -816,7 +807,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-16T19:57:48.278Z"
+  "lastSync": "2026-12-19T14:17:53.663Z"
  },
- "updatedAt": "2026-12-16T19:57:48.280Z"
+ "updatedAt": "2026-12-19T14:17:53.675Z"
 }
