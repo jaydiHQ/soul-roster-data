@@ -70,15 +70,6 @@
      "name": "Manager",
      "people": [
       {
-       "id": "64422c9486",
-       "name": "Crimson",
-       "tag": "",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/c336f2ffdea8f548e1d0997491a67682.jpg",
-       "discordId": "1424093018511900793",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "19a5bfbc9e",
        "name": "Haze",
        "tag": "",
@@ -508,15 +499,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "b7c06b49af",
-       "name": "Crimson",
-       "tag": "",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/c336f2ffdea8f548e1d0997491a67682.jpg",
-       "discordId": "1424093018511900793",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "8362c29840",
        "name": "Nedia",
        "tag": "",
@@ -807,7 +789,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-19T14:17:53.663Z"
+  "lastSync": "2026-12-21T05:05:25.813Z"
  },
- "updatedAt": "2026-12-19T14:17:53.675Z"
+ "updatedAt": "2026-12-21T05:05:25.825Z"
 }
