@@ -526,15 +526,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "78f5f9db99",
-       "name": "Lyriq",
-       "tag": "",
-       "avatar": "",
-       "discordId": "1145890071699009727",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "320c1b34d8",
        "name": "Jaelo",
        "tag": "",
@@ -789,7 +780,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-21T05:05:25.813Z"
+  "lastSync": "2026-12-21T11:07:13.268Z"
  },
- "updatedAt": "2026-12-21T05:05:25.825Z"
+ "updatedAt": "2026-12-21T11:07:13.279Z"
 }
