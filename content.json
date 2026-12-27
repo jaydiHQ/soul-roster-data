@@ -80,15 +80,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "8cf3c1d672",
-       "name": "Wraith",
-       "tag": "",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/133cca0daa868152df91ef43075d2462.jpg",
-       "discordId": "1485595547581677569",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "658e2bf568",
        "name": "Rufus",
        "tag": "Lead",
@@ -739,7 +730,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T22:40:49.061Z"
+  "lastSync": "2026-12-27T22:44:15.323Z"
  },
- "updatedAt": "2026-12-27T22:40:49.061Z"
+ "updatedAt": "2026-12-27T22:44:15.323Z"
 }
