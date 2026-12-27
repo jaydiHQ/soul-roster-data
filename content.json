@@ -71,6 +71,15 @@
        "discordId": "1032769938403893349",
        "nameSource": "discord",
        "tagSource": "discord"
+      },
+      {
+       "id": "b7c26f7274",
+       "name": "lyoszn",
+       "tag": "",
+       "avatar": "",
+       "discordId": "1433818851954393110",
+       "nameSource": "discord",
+       "tagSource": "discord"
       }
      ]
     },
@@ -780,7 +789,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T15:39:50.886Z"
+  "lastSync": "2026-12-27T15:54:54.112Z"
  },
- "updatedAt": "2026-12-27T15:39:50.889Z"
+ "updatedAt": "2026-12-27T15:54:54.112Z"
 }
