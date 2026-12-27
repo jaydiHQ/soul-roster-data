@@ -62,6 +62,15 @@
        "discordId": "1006176894451990538",
        "nameSource": "discord",
        "tagSource": "discord"
+      },
+      {
+       "id": "19bf438c83",
+       "name": "Mossa",
+       "tag": "",
+       "avatar": "",
+       "discordId": "1032769938403893349",
+       "nameSource": "discord",
+       "tagSource": "discord"
       }
      ]
     },
@@ -771,7 +780,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T04:03:31.228Z"
+  "lastSync": "2026-12-27T15:39:50.886Z"
  },
- "updatedAt": "2026-12-27T04:03:31.238Z"
+ "updatedAt": "2026-12-27T15:39:50.889Z"
 }
