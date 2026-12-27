@@ -64,17 +64,7 @@
     {
      "id": "f6bd04b023",
      "name": "Manager",
-     "people": [
-      {
-       "id": "19a5bfbc9e",
-       "name": "Haze",
-       "tag": "",
-       "avatar": "",
-       "discordId": "1162787648600035368",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      }
-     ]
+     "people": []
     },
     {
      "id": "5d349f7138",
@@ -758,7 +748,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T18:43:58.260Z"
+  "lastSync": "2026-12-27T22:38:07.155Z"
  },
- "updatedAt": "2026-12-27T18:43:58.261Z"
+ "updatedAt": "2026-12-27T22:38:07.158Z"
 }
