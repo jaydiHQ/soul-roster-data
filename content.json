@@ -42,15 +42,6 @@
      "name": "Co-Leader",
      "people": [
       {
-       "id": "7d0a296012",
-       "name": "Syko",
-       "tag": "",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/6358c1d49aa5dc5e1c9c5078629a4fc3.jpg",
-       "discordId": "723612368185196594",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "19bf438c83",
        "name": "Mossa",
        "tag": "",
@@ -776,7 +767,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T15:56:31.050Z"
+  "lastSync": "2026-12-27T16:07:20.623Z"
  },
- "updatedAt": "2026-12-27T15:56:31.050Z"
+ "updatedAt": "2026-12-27T16:07:20.623Z"
 }
