@@ -107,15 +107,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "03d6418aa5",
-       "name": "prano",
-       "tag": "",
-       "avatar": "",
-       "discordId": "1276097999273070603",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "9b85306287",
        "name": "person",
        "tag": "",
@@ -748,7 +739,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T22:38:07.155Z"
+  "lastSync": "2026-12-27T22:40:49.061Z"
  },
- "updatedAt": "2026-12-27T22:38:07.158Z"
+ "updatedAt": "2026-12-27T22:40:49.061Z"
 }
