@@ -51,19 +51,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "753f240ff8",
-       "name": "Jaydi",
-       "tag": "",
-       "avatar": "",
-       "links": [
-        "https://jaydihq.com/",
-        "https://madeinheavenfx.com/"
-       ],
-       "discordId": "1006176894451990538",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "19bf438c83",
        "name": "Mossa",
        "tag": "",
@@ -789,7 +776,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T15:54:54.112Z"
+  "lastSync": "2026-12-27T15:56:31.050Z"
  },
- "updatedAt": "2026-12-27T15:54:54.112Z"
+ "updatedAt": "2026-12-27T15:56:31.050Z"
 }
