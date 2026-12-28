@@ -18,15 +18,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "5365f2ed01",
-       "name": "Astro",
-       "tag": "",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/78ba0200c018871d98cc4b874fa5ab44.jpg",
-       "discordId": "1091483033699369091",
-       "nameSource": "discord",
-       "tagSource": "discord"
-      },
-      {
        "id": "5993a68c88",
        "name": "Merkzi",
        "tag": "",
@@ -740,7 +731,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-28T00:37:03.466Z"
+  "lastSync": "2026-12-28T13:31:35.892Z"
  },
- "updatedAt": "2026-12-28T00:37:03.466Z"
+ "updatedAt": "2026-12-28T13:31:35.892Z"
 }
