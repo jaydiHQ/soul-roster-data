@@ -64,7 +64,17 @@
     {
      "id": "f6bd04b023",
      "name": "Manager",
-     "people": []
+     "people": [
+      {
+       "id": "710f97c860",
+       "name": "Perplex",
+       "tag": "Lead",
+       "avatar": "",
+       "discordId": "1061227514820820993",
+       "nameSource": "discord",
+       "tagSource": "discord"
+      }
+     ]
     },
     {
      "id": "5d349f7138",
@@ -730,7 +740,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-27T22:44:15.323Z"
+  "lastSync": "2026-12-28T00:37:03.466Z"
  },
- "updatedAt": "2026-12-27T22:44:15.323Z"
+ "updatedAt": "2026-12-28T00:37:03.466Z"
 }
