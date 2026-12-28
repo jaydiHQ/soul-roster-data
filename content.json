@@ -225,15 +225,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "41bbbd4f95",
-       "name": "Giyu",
-       "tag": "",
-       "avatar": "",
-       "discordId": "693795190686875669",
-       "nameSource": "manual",
-       "tagSource": "discord"
-      },
-      {
        "id": "e6ea5acbd9",
        "name": "Sets",
        "tag": "",
@@ -740,7 +731,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-28T16:04:31.878Z"
+  "lastSync": "2026-12-28T22:34:24.383Z"
  },
- "updatedAt": "2026-12-28T16:04:31.878Z"
+ "updatedAt": "2026-12-28T22:34:24.385Z"
 }
