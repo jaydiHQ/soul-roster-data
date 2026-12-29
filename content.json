@@ -207,15 +207,6 @@
        "tagSource": "discord"
       },
       {
-       "id": "1e208b8164",
-       "name": "Saph",
-       "tag": "Lead",
-       "avatar": "https://raw.githubusercontent.com/jaydiHQ/soul-roster-data/main/avatars/72947f4af1813fcffd8b0399c2419d28.jpg",
-       "discordId": "1143060477061103706",
-       "nameSource": "manual",
-       "tagSource": "discord"
-      },
-      {
        "id": "e6ea5acbd9",
        "name": "Sets",
        "tag": "",
@@ -722,7 +713,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-29T01:20:05.804Z"
+  "lastSync": "2026-12-29T02:03:22.558Z"
  },
- "updatedAt": "2026-12-29T01:20:05.805Z"
+ "updatedAt": "2026-12-29T02:03:22.558Z"
 }
