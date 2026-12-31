@@ -475,6 +475,15 @@
        "discordId": "586361344639500299",
        "nameSource": "discord",
        "tagSource": "discord"
+      },
+      {
+       "id": "3e1e92fa1e",
+       "name": "Ducky",
+       "tag": "",
+       "avatar": "",
+       "discordId": "1271268455857000549",
+       "nameSource": "discord",
+       "tagSource": "discord"
       }
      ]
     },
@@ -713,7 +722,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-29T02:03:22.558Z"
+  "lastSync": "2026-12-31T13:31:03.037Z"
  },
- "updatedAt": "2026-12-29T02:03:22.558Z"
+ "updatedAt": "2026-12-31T13:31:03.037Z"
 }
