@@ -73,6 +73,15 @@
        "discordId": "248197102797062149",
        "nameSource": "discord",
        "tagSource": "discord"
+      },
+      {
+       "id": "3a7b7e1977",
+       "name": "rem",
+       "tag": "Lead",
+       "avatar": "",
+       "discordId": "1430702518064644292",
+       "nameSource": "discord",
+       "tagSource": "discord"
       }
      ]
     },
@@ -722,7 +731,7 @@
     "tag": "Lead"
    }
   ],
-  "lastSync": "2026-12-31T13:31:03.037Z"
+  "lastSync": "2027-01-01T14:42:40.894Z"
  },
- "updatedAt": "2026-12-31T13:31:03.037Z"
+ "updatedAt": "2027-01-01T14:42:40.894Z"
 }
